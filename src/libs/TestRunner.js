@@ -164,7 +164,7 @@ export default class TestRunner extends EventTarget {
 
           iframe.src = isDevelopment
               ? createURL('http://localhost:8081/runner-03.html', {...(test && {test}), url: 'http://localhost:8080/jsbenchit-runner.js'})
-              : createURL('https://jsbenchitrunner.devcomments.org/runner-03.html', {...(test && {test}), url: 'https://jsbenchit.org/jsbenchit-runner.js'});
+              : createURL('https://jsbenchitrunner.jsgist-snippets.org/runner-03.html', {...(test && {test}), url: 'https://jsbenchit.org/jsbenchit-runner.js'});
           iframe.style.display = 'none';
           document.body.appendChild(iframe);
         });
